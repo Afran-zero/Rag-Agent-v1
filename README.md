@@ -49,7 +49,7 @@ Edit `.env`:
 
 ```dotenv
 # === Required - Core Services ===
-GOOGLE_API_KEY=AIzaSyACmiWUIN0IN0NLoQeF7AMv9yuicc5hjeA
+GOOGLE_API_KEY=A.....
 SUPABASE_URL=https://your-project.supabase.co
 SUPABASE_KEY=your-anon-key
 SUPABASE_DB_URL=postgresql://postgres:password@db.your-project.supabase.co:5432/postgres
