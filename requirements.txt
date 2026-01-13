@@ -1,0 +1,14 @@
+chainlit
+langchain
+langchain-google-genai
+langchain-community
+langchain-text-splitters
+langgraph
+supabase
+postgrest
+pypdf
+python-dotenv
+sentence-transformers
+torch
+websockets
+httpx
